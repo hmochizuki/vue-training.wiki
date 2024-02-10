@@ -3,5 +3,5 @@ vue.js や周辺技術、ルーツなどの学習をするためのリポジト�
 # 周辺ツール
 - [github projects](https://github.com/users/hmochizuki/projects/1/views/1)
   - やりたいこと・挑戦したいこと・改善したいことなどをこちらで管理
-- [Netrift]https://app.netlify.com/sites/kana-chan-vue-training/configuration/general)
+- [netlify](https://app.netlify.com/sites/kana-chan-vue-training/configuration/general)
   - こちらで Hosting する
