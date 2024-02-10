@@ -1,4 +1,7 @@
 vue.js や周辺技術、ルーツなどの学習をするためのリポジトリ。
 
-# ルール
-- やりたいこと・改善したいことは [project](https://github.com/users/hmochizuki/projects/1/views/1) で管理する
+# 周辺ツール
+- [github projects](https://github.com/users/hmochizuki/projects/1/views/1)
+  - やりたいこと・挑戦したいこと・改善したいことなどをこちらで管理
+- [Netrift]https://app.netlify.com/sites/kana-chan-vue-training/configuration/general)
+  - こちらで Hosting する
